@@ -1,0 +1,1 @@
+# satscope_kit_aids_a
